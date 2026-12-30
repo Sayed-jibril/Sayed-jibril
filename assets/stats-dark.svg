@@ -1,0 +1,45 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 185" width="900" height="185" role="img" aria-label="GitHub Engineering Statistics">
+  <style>
+    .hdr { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #f8fafc; }
+    .k { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 13px; fill: #cbd5e1; }
+    .v { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-weight: 700; font-size: 14px; fill: #38bdf8; }
+    .legend { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; font-weight: 600; fill: #cbd5e1; }
+    .pct { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 11.5px; fill: #94a3b8; }
+    @keyframes growBar { from { transform: scaleX(0); } to { transform: scaleX(1); } }
+    .bar-anim { transform-origin: left center; animation: growBar 1.1s cubic-bezier(0.16, 1, 0.3, 1) forwards; }
+  </style>
+
+  <!-- Left Card: Repository Overview -->
+  <rect x="0" y="0" width="435" height="185" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="24" y="34" class="hdr">GitHub Engineering Overview</text>
+  <line x1="24" y1="48" x2="411" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+  <text x="24" y="78" class="k">Public Repositories</text>
+  <text x="411" y="78" text-anchor="end" class="v">40</text>
+
+  <text x="24" y="106" class="k">Original Owned Repositories</text>
+  <text x="411" y="106" text-anchor="end" class="v">40</text>
+
+  <text x="24" y="134" class="k">Total Stars &amp; Forks</text>
+  <text x="411" y="134" text-anchor="end" class="v">0 stars · 0 forks</text>
+
+  <text x="24" y="162" class="k">GitHub Followers</text>
+  <text x="411" y="162" text-anchor="end" class="v">2</text>
+
+  <!-- Right Card: Top Languages -->
+  <rect x="455" y="0" width="445" height="185" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+  <text x="479" y="34" class="hdr">Primary Engineering Languages</text>
+  <line x1="479" y1="48" x2="876" y2="48" stroke="#1e293b" stroke-width="1"/>
+
+  <g transform="translate(479, 64)">
+    <rect x="0" y="0" width="400" height="10" rx="5" fill="#1e293b"/>
+    <clipPath id="barClip"><rect x="0" y="0" width="400" height="10" rx="5"/></clipPath>
+    <g clip-path="url(#barClip)" class="bar-anim">
+      <rect x="0.0" y="0" width="194.4" height="10" fill="#DA5B0B" /><rect x="194.4" y="0" width="159.6" height="10" fill="#3572A5" /><rect x="354.0" y="0" width="21.6" height="10" fill="#E34C26" /><rect x="375.6" y="0" width="17.2" height="10" fill="#3178C6" /><rect x="392.8" y="0" width="6.0" height="10" fill="#F1E05A" /><rect x="398.8" y="0" width="4.0" height="10" fill="#4F5D95" />
+    </g>
+  </g>
+
+  <g transform="translate(479, 94)">
+    <g transform="translate(0, 0)"><circle cx="5" cy="5" r="4.5" fill="#DA5B0B"/><text x="16" y="9" class="legend">Jupyter Notebook</text><text x="188" y="9" text-anchor="end" class="pct">48.6%</text></g><g transform="translate(205, 0)"><circle cx="5" cy="5" r="4.5" fill="#3572A5"/><text x="16" y="9" class="legend">Python</text><text x="188" y="9" text-anchor="end" class="pct">39.9%</text></g><g transform="translate(0, 26)"><circle cx="5" cy="5" r="4.5" fill="#E34C26"/><text x="16" y="9" class="legend">HTML</text><text x="188" y="9" text-anchor="end" class="pct">5.4%</text></g><g transform="translate(205, 26)"><circle cx="5" cy="5" r="4.5" fill="#3178C6"/><text x="16" y="9" class="legend">TypeScript</text><text x="188" y="9" text-anchor="end" class="pct">4.3%</text></g><g transform="translate(0, 52)"><circle cx="5" cy="5" r="4.5" fill="#F1E05A"/><text x="16" y="9" class="legend">JavaScript</text><text x="188" y="9" text-anchor="end" class="pct">1.5%</text></g><g transform="translate(205, 52)"><circle cx="5" cy="5" r="4.5" fill="#4F5D95"/><text x="16" y="9" class="legend">PHP</text><text x="188" y="9" text-anchor="end" class="pct">0.3%</text></g>
+  </g>
+</svg>

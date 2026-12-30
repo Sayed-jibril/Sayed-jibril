@@ -1,0 +1,54 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 186" width="900" height="186" role="img" aria-label="Core ML, Deep Learning, and LLM Engineering Architecture">
+  <defs>
+    <linearGradient id="p1" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#38bdf8"/><stop offset="100%" stop-color="#6366f1"/></linearGradient>
+    <linearGradient id="p2" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#6366f1"/><stop offset="100%" stop-color="#a855f7"/></linearGradient>
+    <linearGradient id="p3" x1="0%" y1="0%" x2="100%" y2="0%"><stop offset="0%" stop-color="#10b981"/><stop offset="100%" stop-color="#38bdf8"/></linearGradient>
+  </defs>
+  <style>
+    .code { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; fill: #38bdf8; letter-spacing: 1px; }
+    .code2 { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; fill: #a855f7; letter-spacing: 1px; }
+    .code3 { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10px; font-weight: 700; fill: #34d399; letter-spacing: 1px; }
+    .h { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-weight: 700; font-size: 15px; fill: #f8fafc; }
+    .b { font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Helvetica, Arial, sans-serif; font-size: 12px; fill: #cbd5e1; }
+    .t { font-family: ui-monospace, SFMono-Regular, Menlo, Monaco, Consolas, monospace; font-size: 10.5px; fill: #94a3b8; }
+  </style>
+
+  <!-- Pillar 1: Machine Learning & Statistics -->
+  <g transform="translate(0, 4)">
+    <rect width="288" height="178" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+    <rect width="288" height="3.5" rx="2" fill="url(#p1)"/>
+    <text x="20" y="30" class="code">01 // MACHINE LEARNING</text>
+    <text x="20" y="54" class="h">Statistical &amp; Tabular ML</text>
+    <text x="20" y="78" class="b">· LightGBM, XGBoost &amp; StatsForecast</text>
+    <text x="20" y="98" class="b">· Quantile &amp; Time-Series Forecasting</text>
+    <text x="20" y="118" class="b">· Conformal Prediction &amp; Bootstrap CIs</text>
+    <text x="20" y="138" class="b">· SHAP Explainability &amp; Anomaly Models</text>
+    <text x="20" y="162" class="t">EconPulse AI · Ejection Fraction</text>
+  </g>
+
+  <!-- Pillar 2: Deep Learning & Vision -->
+  <g transform="translate(306, 4)">
+    <rect width="288" height="178" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+    <rect width="288" height="3.5" rx="2" fill="url(#p2)"/>
+    <text x="20" y="30" class="code2">02 // DEEP LEARNING &amp; VISION</text>
+    <text x="20" y="54" class="h">Neural Architectures &amp; CV</text>
+    <text x="20" y="78" class="b">· PyTorch, TensorFlow &amp; Keras</text>
+    <text x="20" y="98" class="b">· 1D-CNN, LSTM, U-Net &amp; ViT</text>
+    <text x="20" y="118" class="b">· Conditional Diffusion (Tabular TTA)</text>
+    <text x="20" y="138" class="b">· YOLOv8, OpenCV, OCR &amp; Grad-CAM</text>
+    <text x="20" y="162" class="t">RUL Estimation · Medical Imaging</text>
+  </g>
+
+  <!-- Pillar 3: LLMs, RAG & Production Systems -->
+  <g transform="translate(612, 4)">
+    <rect width="288" height="178" rx="14" fill="#0f172a" stroke="#1e293b" stroke-width="1.5"/>
+    <rect width="288" height="3.5" rx="2" fill="url(#p3)"/>
+    <text x="20" y="30" class="code3">03 // LLMs, RAG &amp; SYSTEMS</text>
+    <text x="20" y="54" class="h">Grounded AI &amp; Production APIs</text>
+    <text x="20" y="78" class="b">· Hybrid RAG (FAISS, BM25, MedCPT)</text>
+    <text x="20" y="98" class="b">· NLI Faithfulness &amp; Abstention</text>
+    <text x="20" y="118" class="b">· Multi-Provider Routing &amp; Agents</text>
+    <text x="20" y="138" class="b">· FastAPI, Next.js, Postgres &amp; Docker</text>
+    <text x="20" y="162" class="t">Ziyora AI · BioTrust-RAG · HORIZON</text>
+  </g>
+</svg>
